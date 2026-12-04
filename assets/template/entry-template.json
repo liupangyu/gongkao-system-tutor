@@ -1,0 +1,16 @@
+[
+  {
+    "module": "言语 / 数量 / 判断 / 资料 / 常识 / 申论（任选一个）",
+    "type": "题型名，照老师讲义的叫法，如 逻辑填空 / 工程问题 / 归纳概括",
+    "kind": "principle | method | step | mnemonic | pitfall | example | framework | knowledge",
+    "title": "条目标题（一句话）",
+    "content": "老师原意：尽量保留老师的说法，不加自己的理解",
+    "steps": ["步骤1（method/step 类必写）", "步骤2"],
+    "mnemonic": "口诀原文（kind=mnemonic 必写，一字不改）",
+    "points": ["得分点/结构要素（申论 framework 必写）"],
+    "pitfalls": ["老师强调的易错点"],
+    "examples": ["老师讲过的例题摘要（可选）"],
+    "keywords": ["方便检索的词：题目里常出现的信号词"],
+    "source": { "sid": "S1", "loc": "P12 或 12:30 或 §3" }
+  }
+]
